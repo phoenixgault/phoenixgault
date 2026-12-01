@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**phoenixgault/phoenixgault** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Phoenix Gault 👋
 
-Here are some ideas to get you started:
+### Information Technology Student | Teesside University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a first-year Information Technology student at Teesside University with a keen interest in technology with a strong background in creative subjects such as Graphic Design. I use this GitHub profile to easily showcase any projects I have worked on throughout my course alongside personal projects in my free time.
+
+---
+
+## Projects
+
+### Coin Collection Application
+An application developed using Glide, demonstrating application design and development.
+
+### JavaScript Game - College Project
+An application developed using App Lab (code.org), demonstrating basic programming and interactive application development.
+
+### IoT Device Proposal
+A proposed Internet of Things solution, exploring device functionality, technology and practical applications.
+
+### Personal Portfolio Website
+My personal portfolio showcasing my IT projects, graphic design and creative work.
+
+### Graphic Design
+A collection of logo concepts, branding projects, digital artwork and visual design.
+
+---
+
+## Technologies & Skills
+
+- Power Apps
+- SQL / Microsoft SQL Server
+- JavaScript
+- Cisco Packet Tracer
+- AWS Cloud Foundations
+- Graphic Design (Adobe Photoshop, Affinity Designer, Procreate)
+
+---
+
+## Find Me Online
+
+- **Portfolio:** [Visit my portfolio](https://sites.google.com/view/phoenix-gault-portfolio/home)
+- **LinkedIn Profile:** [Connect with me](https://linkedin.com/in/phoenix-gault)
+- **LinkedIn Company Page:** [Explore my work](https://linkedin.com/company/designs-by-phoenix)
+- **Instagram Page:** [View my posts](https://www.instagram.com/designbyphoenix?gwpx=YXF0ejdjMjQxMnJh&utm_source=qr)
+
+---
+
+*This profile is continually being developed as I work on new projects throughout university and expand my technical skills.*
