@@ -9,19 +9,19 @@ I am a first-year Information Technology student at Teesside University with a k
 
 ## Projects
 
-### Coin Collection Application
+### Coin Collection Application, [CoinNest](https://github.com/phoenixgault/coin-collection-app) 
 An application developed using Glide, demonstrating application design and development.
 
-### JavaScript Game - College Project
+### JavaScript Game - [College Project](https://github.com/phoenixgault/madness-minigames) 
 An application developed using App Lab (code.org), demonstrating basic programming and interactive application development.
 
-### IoT Device Proposal
+### IoT Device Proposal - [College Project](https://github.com/phoenixgault/iot-device-proposal) 
 A proposed Internet of Things solution, exploring device functionality, technology and practical applications.
 
-### Personal Portfolio Website
+### Personal Portfolio [Website](https://github.com/phoenixgault/portfolio-website) 
 My personal portfolio showcasing my IT projects, graphic design and creative work.
 
-### Graphic Design
+### Graphic Design [Work](https://github.com/phoenixgault/graphic-design) 
 A collection of logo concepts, branding projects, digital artwork and visual design.
 
 ---
@@ -42,7 +42,7 @@ A collection of logo concepts, branding projects, digital artwork and visual des
 - **Portfolio:** [Visit my portfolio](https://sites.google.com/view/phoenix-gault-portfolio/home)
 - **LinkedIn Profile:** [Connect with me](https://linkedin.com/in/phoenix-gault)
 - **LinkedIn Company Page:** [Explore my work](https://linkedin.com/company/designs-by-phoenix)
-- **Instagram Page:** [View my posts](https://www.instagram.com/designbyphoenix?gwpx=YXF0ejdjMjQxMnJh&utm_source=qr)
+- **Instagram Page:** [View my posts](https://www.instagram.com/designbyphoenix/)
 
 ---
 
