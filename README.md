@@ -1,7 +1,7 @@
 
 # Hi, I'm Phoenix Gault 👋
 
-### Information Technology Student | Teesside University
+### Information Technology Student | Graphic Designer
 
 I am a first-year Information Technology student at Teesside University with a keen interest in technology with a strong background in creative subjects such as Graphic Design. I use this GitHub profile to easily showcase any projects I have worked on throughout my course alongside personal projects in my free time.
 
